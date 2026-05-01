@@ -46,9 +46,6 @@ const districtCoords = {
   Vavuniya: { latitude: 8.7514, longitude: 80.4971 },
   Mannar: { latitude: 8.9810, longitude: 79.904 },
   
-  // Central Province (Hill Country)
-  "Nuwara Eliya": { latitude: 6.9497, longitude: 80.7891 },
-  
   // Sabaragamuwa Province
   Kegalle: { latitude: 7.2513, longitude: 80.3464 }
 };
