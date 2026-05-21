@@ -5,5 +5,13 @@ import tailwindcss from '@tailwindcss/vite'
 
 export default defineConfig({
    plugins: [react(), tailwindcss()],
-  
+   server: {
+      proxy: {
+         '/api': {
+            target: process.env.VITE_BACKEND_URL || 'https://smart-agri-backend-tau.vercel.app',
+            changeOrigin: true,
+            rewrite: (path) => path.replace(/^\/api/, '/api'),
+         },
+      },
+   },
 })
