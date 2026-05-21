@@ -8,7 +8,7 @@ export default defineConfig({
    server: {
       proxy: {
          '/api': {
-            target: process.env.VITE_BACKEND_URL || 'https://smart-agri-backend-7bg4.vercel.app/',
+            target: process.env.VITE_BACKEND_URL || 'https://smart-agri-backend-7bg4.vercel.app',
             changeOrigin: true,
             rewrite: (path) => path.replace(/^\/api/, '/api'),
          },
